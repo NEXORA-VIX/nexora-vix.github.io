@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://nexora-vix.github.io/sitemap.xml
